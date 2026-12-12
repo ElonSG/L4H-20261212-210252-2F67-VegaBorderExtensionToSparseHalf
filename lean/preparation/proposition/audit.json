@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both slack allowances are weak inequalities. Equal side sizes satisfy the ordering in the first alternative.",
+      "clause": "source-claim",
+      "conclusion": "The selected subset contains every vertex in the chosen border and satisfies the sparse-half size and edge bound.",
+      "definitions": "The four complementary cycle slacks are represented as two color slack sums.",
+      "dependencies": "The proof uses uniform selection among four cycle classes when they suffice, otherwise two bipartite subgraphs cover the extra center edges.",
+      "hypotheses": "Strict minimum degree is required. The first alternative demands both order comparisons and uses the one-tenth threshold. The second uses five forty-eighths.",
+      "nonvacuity": "The conclusion is stronger than an ordinary sparse half because the whole selected border is prescribed.",
+      "quantifiers": "Every distinct choice of the three colors and both center deletion flags are considered.",
+      "scope_and_credit": "The target covers the two alternatives of Proposition four point four together.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cdda55dc35417062f5e547e99635a1afc3a8f45e71a89dce96f59779a225c0ab",
+  "repository": "lean4human/L4H-20261212-210252-2F67-VegaBorderExtensionToSparseHalf",
+  "reviewer_operation": "site-review-oafL7-D8Od1_kF1ByABT6lGg8GVOruQ3xa3TJ6w4SAM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The selected subset contains every vertex in the chosen border and satisfies the sparse-half size and edge bound. The target covers the two alternatives of Proposition four point four together. The source location is Section 4, pages 6 and 7, Proposition 4.4. Strict minimum degree is required. The first alternative demands both order comparisons and uses the one-tenth threshold. The second uses five forty-eighths.",
+  "source_digest": "e4609c0b9688df96cc86e0d1dba22e0d76fd8b2ff2de062313540f89cf56fb65",
+  "target_id": "proposition"
+}
