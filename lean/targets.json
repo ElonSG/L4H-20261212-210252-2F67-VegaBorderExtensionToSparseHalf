@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F67-VegaBorderExtensionToSparseHalf",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Assume minimum degree greater than $n/3$. The chosen border extends to a sparse half if either its size is at least $n/10$, its complementary cycle slack is at most $n/15$, and both complementary cycle sides have the same ordering, or its size is at least $5n/48$ with complementary cycle slack at most $n/18$.",
+          "title": "Completing a Vega border to a sparse half",
+          "value": "The output contains the whole chosen border and uses either of the two sufficient criteria."
+        },
+        "zh": {
+          "statement": "设最小度大于 $n/3$。若所选边界大小至少为 $n/10$、另外两种颜色的环类总余量至多为 $n/15$ 且两侧类的相对大小顺序相同，或者该边界大小至少为 $5n/48$ 且总余量至多为 $n/18$，则能扩成稀疏半集。",
+          "title": "将 Vega 边界扩成稀疏半集",
+          "value": "使将 Vega 边界扩成稀疏半集成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, pages 6 and 7, Proposition 4.4",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "7753c220f4954d28268fe1a5699c6dd6d6edaaea",
+        "sha256": "e4609c0b9688df96cc86e0d1dba22e0d76fd8b2ff2de062313540f89cf56fb65"
+      },
+      "state": "preparing",
+      "target_digest": "8a0741ae16d7e8f35cf48ea0ecd2629abda6c8bbdd2a931cf40453f1fc7f0416"
+    }
+  }
 }
