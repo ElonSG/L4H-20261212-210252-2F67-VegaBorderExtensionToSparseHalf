@@ -24,6 +24,30 @@
           "value": "使将 Vega 边界扩成稀疏半集成为可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+        "correspondence": {
+          "conclusion": "Assume minimum degree greater than $n/3$. The chosen border extends to a sparse half if either its size is at least $n/10$, its complementary cycle slack is at most $n/15$, and both complementary cycle sides have the same ordering, or its size is at least $5n/48$ with complementary cycle slack at most $n/18$.",
+          "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+          "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+          "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+          "reviewer": "site-review-oafL7-D8Od1_kF1ByABT6lGg8GVOruQ3xa3TJ6w4SAM",
+          "scope": "The output contains the whole chosen border and uses either of the two sufficient criteria.",
+          "source_statement": "Read the quoted clause in Section 4, pages 6 and 7, Proposition 4.4 of the fixed edition."
+        },
+        "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+        "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+        "evidence": {
+          "audit_sha256": "e0a219f7a0fd3d857ddfaa6405f1f4e2e2c268f34074518c02fe2a0ab9da0915",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cdda55dc35417062f5e547e99635a1afc3a8f45e71a89dce96f59779a225c0ab"
+        },
+        "nonvacuity": "An order-thirty-two blow-up retaining the first red border vertex and omitting the second center has minimum degree eleven. A border of size four and complementary slack four thirds satisfy both numerical thresholds with the required ordering.",
+        "preparer": "site-publication-7753c220f4954d28268fe1a5699c6dd6d6edaaea",
+        "reviewer": "site-review-oafL7-D8Od1_kF1ByABT6lGg8GVOruQ3xa3TJ6w4SAM",
+        "source_sha256": "e4609c0b9688df96cc86e0d1dba22e0d76fd8b2ff2de062313540f89cf56fb65",
+        "target_digest": "8a0741ae16d7e8f35cf48ea0ecd2629abda6c8bbdd2a931cf40453f1fc7f0416"
+      },
       "source": {
         "authors": [
           "César Bispo",
@@ -36,7 +60,7 @@
         "revision": "7753c220f4954d28268fe1a5699c6dd6d6edaaea",
         "sha256": "e4609c0b9688df96cc86e0d1dba22e0d76fd8b2ff2de062313540f89cf56fb65"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8a0741ae16d7e8f35cf48ea0ecd2629abda6c8bbdd2a931cf40453f1fc7f0416"
     }
   }
